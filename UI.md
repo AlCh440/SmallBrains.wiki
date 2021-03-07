@@ -28,3 +28,9 @@ Because this game is very simple, the in-game UI is small. We can see a rectangl
 
 ![](https://i.imgur.com/v7KFMP7.png)
 
+## Sprites
+
+The only sprite we found is the menu sprite:
+
+![](https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/UI/Sprites/sprite_menu.png)
+
