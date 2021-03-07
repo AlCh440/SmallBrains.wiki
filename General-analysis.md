@@ -6,7 +6,7 @@ Sokoban (倉庫番, Sōko-ban) is series of a puzzle video games in which the pl
 
  Implementations of Sokoban have been written for numerous computer platforms, including almost all home computer and personal computer systems. Different versions also exist for video game consoles, mobile phones, graphic calculators, digital cameras and electronic organizers.
 
-The original (1981) game had a big influence and created many sequels and similar genre games. The most recent for example is HELLTAKER, that was released in 11 may 2020 by vanripper. 
+The original (1981) game had a big influence and created many sequels and similar genre games. The most recent ones, for example is HELLTAKER, that was released in 11 may 2020 by vanripper. 
 
 ![](https://cdn.cloudflare.steamstatic.com/steam/apps/1289310/ss_6b1135e5c398eb1e19200dc5e2a49275ce5878b0.1920x1080.jpg?t=1608234933)
 
