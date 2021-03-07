@@ -1,12 +1,12 @@
 # MENU
-* [Welcome page][welcomepage]
+* [Home][welcomepage]
 * [General analysis][generalanalysis]
 * [Design][design]
 * [UI][ui]
 * [Audio][audio]
 * [Art][art]
 
-[welcomepage]: https://github.com/AlCh440/SmallBrains/wiki/Welcome-page
+[welcomepage]: https://github.com/AlCh440/SmallBrains/wiki/Home
 [generalanalysis]: https://github.com/AlCh440/SmallBrains/wiki/General-analysis
 [design]: https://github.com/AlCh440/SmallBrains/wiki/Design
 [ui]: https://github.com/AlCh440/SmallBrains/wiki/UI
