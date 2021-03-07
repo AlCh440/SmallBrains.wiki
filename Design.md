@@ -3,11 +3,11 @@ This game starts with an expectacular history. First, There is a girl. Well, a r
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image01.png" width="122" height="111"> &nbsp;
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image02.png" width="122" height="111"> &nbsp;
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image03.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image04.png" width="122" height="111">  
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image05.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image04.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image05.png" width="122" height="111">  
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image06.png" width="122" height="111"> &nbsp;
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image07.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image08.png" width="122" height="111">  
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image08.png" width="122" height="111"> &nbsp;
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image09.png" width="122" height="111"> &nbsp;
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image10.png" width="122" height="111"> 
 
