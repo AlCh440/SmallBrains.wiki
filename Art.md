@@ -2,7 +2,7 @@
 
 Super Soukoban's mood is humorous in the menus and the cutscenes, but industrial and plain in-game. Being a Japan-only game, we don't hava a lot of concept art besides the official artwork for the game.
 <p align="left">
-<img width="595" height="418" src="https://i.ebayimg.com/images/g/JOIAAOSwhX1evTnm/s-l1600.jpg">
+<img width="595" height="418" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/art_images/image_01.jpg">
 </p>
 
 ## The Sprites
@@ -11,7 +11,7 @@ Super Soukoban's mood is humorous in the menus and the cutscenes, but industrial
 The Spritesheet for the playable character is the following one:
 
 <p align="left">
-  <img width="512" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Sprites/Spritesheet.png">
+  <img width="512" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Sprites/sprite_sheet.png">
 </p>
 
 ### Items and Other Objects
@@ -27,7 +27,7 @@ In contrast to the happy and colourful official artwork, the actual game has a m
 The tileset for Super Soukoban is the following one:
 
 <p align="left">
-<img width="256" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Tiles/Tilesheet.png">
+<img width="256" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Tiles/tile_sheet.png">
 </p>
 
 
