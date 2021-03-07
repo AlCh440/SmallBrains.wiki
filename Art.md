@@ -11,7 +11,7 @@ Super Soukoban's mood is humorous in the menus and the cutscenes, but industrial
 The Spritesheet for the playable character is the following one:
 
 <p align="left">
-  <img width="512" height="512" src="https://i.gyazo.com/e25fca13d06fc3a0dc90f9ab39230ce6.png">
+  <img width="512" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Sprites/Spritesheet.png">
 </p>
 
 ### Items and Other Objects
@@ -27,7 +27,7 @@ In contrast to the happy and colourful official artwork, the actual game has a m
 The tileset for Super Soukoban is the following one:
 
 <p align="left">
-<img width="256" height="512" src="https://i.gyazo.com/88955121d12f19862b3e0229d942d322.png">
+<img width="256" height="512" src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Art/Tiles/Tilesheet.png">
 </p>
 
 
