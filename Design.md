@@ -2,16 +2,16 @@
 
 This game starts with a meaningful history. First, There is a girl. Well, a really beautiful girl. And our hero in a yellow car ask her to get together some coffee. In this moment, a way more cooler car appears, and the guy from the other car ask her the same question. Obviously, the girl get in the fanciest car. At this point, our hero decides to get a new car. And so the story begins. Those are the images of the story. 
 
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image01.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image02.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image03.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image04.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image05.png" width="122" height="111">  
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image06.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image07.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image08.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image09.png" width="122" height="111"> &nbsp;
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image10.png" width="122" height="111"> 
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image01.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image02.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image03.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image04.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image05.png" width="122" height="111">  
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image06.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image07.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image08.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image09.png" width="122" height="111"> &nbsp;
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image10.png" width="122" height="111"> 
 
 
 ### Level analysis
@@ -19,6 +19,32 @@ This game starts with a meaningful history. First, There is a girl. Well, a real
 The game has no complex mechanics nor items, you have 4 total inputs in game, which are: up, down, left and right. There are no items that change the mechanics. There are 50 levels, but we are only making 5, so we will only show those 5 levels:
 
 #### Level 1:
+This level has 3 boxes, and has quite a repetitive pattern, so it is easier than others. 
 
-<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_01.png">
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_01.png" width= "300" height="222">  
+
+
+#### Level 2:
+As level 1, this level is also repetitive and have three boxes to move to the points.  
+
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_02.png" width= "300" height="222">
+
+#### Level 3:
+This level is a little bit harder, because one of the points is separate from the others.  
+
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_03.png" width= "300" height="222">
+
+#### Level 4:
+Instead of separating the points like the level 3, now the route the boxes follow to reach the points is different, so the difficulty increases.  
+
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_04.png" width= "300" height="222">
+
+#### Level 5:
+This level is the most difficult due to the reduction of mobility.  
+
+<img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_levels/level_05.png" width= "300" height="222">
+
+#### Level layout:
+
+The player can move in any of the four directions if he has not any wall in that direction. The boxes are not a collision layout if they have not a wall in the direction the player is moving the box to.
 
