@@ -9,4 +9,5 @@ Super Soukoban is a logic-based game where you have to move some boxes into dots
 We are four people working in this project:  
 Ogylandy Yespagambetov   email: espagambetovoglan@mail.ru  
 Albert Chica Ferrer      email: achica66@gmail.com  
-Carlos Godoy Núñez       email: cgn2.2002@gmail.com  Pau García i Quiroga     email: traxor21@gmail.com
+Carlos Godoy Núñez       email: cgn2.2002@gmail.com  
+Pau García i Quiroga     email: traxor21@gmail.com
