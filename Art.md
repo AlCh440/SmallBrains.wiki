@@ -20,10 +20,14 @@ The only in-game animations are the ones done by the playable character, so the 
 ## Level Art
 In contrast to the happy and colourful official artwork, the actual game has a more desaturated color scheme, with a lot of brown colours. In contrast to all of the brownish red of the scenario, the playable character has a blue look to differenciate himself from the background. You can see this in the following picture, which shows a level in the game. All of the levels use the same tiles without any kind of visual change.
 
+<p align="left">
 <img width="595" height="418" src="https://i.gyazo.com/8597ea9405a4b99689beead11a3ac44b.png">
 </p>
 
 The tileset for Super Soukoban is the following one:
 
+<p align="left">
+<img width="256" height="512" src="https://i.gyazo.com/88955121d12f19862b3e0229d942d322.png">
+</p>
 
 
