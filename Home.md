@@ -10,7 +10,11 @@ Super Soukoban is a logic-based game where you have to move some boxes into dots
 </p> 
 
 ### We are four people working in this project:    
-Ogylandy Yespagambetov       &nbsp;&nbsp;&nbsp;&nbsp;      Github account: Oga29  
-Albert Chica Ferrer          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   Github account: AlCh440  
-Carlos Godoy Núñez           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             Github account: 3cgn8  
-Pau García i Quiroga         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             Github account: PaGaQi
+* Ogylandy Yespagambetov
+    * Oga29  
+* Albert Chica Ferrer
+    * AlCh440  
+* Carlos Godoy Núñez
+    * 3cgn8  
+* Pau García i Quiroga
+    * PaGaQi
