@@ -16,7 +16,7 @@ This game starts with a meaningful history. First, There is a girl. Well, a real
 
 ### Level analysis
 
-The game has no complex mechanics nor items, you have 5 total inputs in game, which are: up, down, left, right, push. There are no items that change the mechanics. There are 50 levels, but we are only making 5, so we will only show those 5 levels:
+The game has no complex mechanics nor items, you have 4 total inputs in game, which are: up, down, left and right. There are no items that change the mechanics. There are 50 levels, but we are only making 5, so we will only show those 5 levels:
 
 
 
