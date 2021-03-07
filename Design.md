@@ -1,3 +1,5 @@
+### The game history
+
 This game starts with an expectacular history. First, There is a girl. Well, a really beautiful girl. And our hero in a yellow car ask her to get together some coffee. In this moment, a way more cooler car appears, and the guy from the other car ask her the same question. Obviously, the girl get in the fanciest car. At this point, our hero decides to get a new car. And so the story begins. Those are the images of the story. 
 
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/image01.png" width="122" height="111"> &nbsp;
