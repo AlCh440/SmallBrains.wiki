@@ -4,7 +4,7 @@ In the following link you can find the folder with all the music tracks, voices 
 [OGG](https://github.com/AlCh440/SmallBrains/tree/main/WikiResources/Audio/OGG)
 [WAV](https://github.com/AlCh440/SmallBrains/tree/main/WikiResources/Audio/WAV)
 Music files were extracted via zxtune. 
-Sound effects were extracted via snessor95. sound effects didn't have particular name, that's why it was named in order of extraction.
+Sound effects were extracted via snessor95. Sound effects didn't have particular name, that's why it was named in order of extraction.
 ### MUSIC
 The music of the game was written by A.Sada druing the game development. 
 
