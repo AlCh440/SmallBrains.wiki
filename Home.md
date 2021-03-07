@@ -2,7 +2,7 @@
 ## Super Soukoban!
 
 You like puzzles? Because we have a big one for you!  
-Super Soukoban is a logic-based game where you have to move some boxes into dots placed in a warehouse. We now it seems easy, but it is really not as easy as you think. Come and prove us wrong!
+Super Soukoban is a logic-based game where you have to move some boxes into dots placed in a warehouse. We now it seems easy, but it is really not as easy as you think. If you still think you can do it come and prove us wrong!
 
 
 <p align="center">
@@ -18,3 +18,10 @@ Super Soukoban is a logic-based game where you have to move some boxes into dots
     * 3cgn8  
 * Pau García i Quiroga
     * PaGaQi
+
+## Index:
+#### [General analysis](https://github.com/AlCh440/SmallBrains/wiki/General-analysis)
+#### [Design](https://github.com/AlCh440/SmallBrains/wiki/Design)
+#### [User Interface](https://github.com/AlCh440/SmallBrains/wiki/UI)
+#### [Audio](https://github.com/AlCh440/SmallBrains/wiki/Audio)
+#### [Art](https://github.com/AlCh440/SmallBrains/wiki/Art)
