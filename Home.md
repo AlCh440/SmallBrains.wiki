@@ -10,13 +10,13 @@ Super Soukoban is a logic-based game where you have to move some boxes into dots
 </p> 
 
 ### We are four people working in this project:    
-* Ogylandy Yespagambetov
+* Ogylandy Yespagambetov (Designer/QA)
     * Oga29  
-* Albert Chica Ferrer
+* Albert Chica Ferrer (Programmer)
     * AlCh440  
-* Carlos Godoy Núñez
+* Carlos Godoy Núñez (Management)
     * 3cgn8  
-* Pau García i Quiroga
+* Pau García i Quiroga (Artist)
     * PaGaQi
 
 ## Index:
