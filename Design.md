@@ -60,4 +60,16 @@ The box is an object that needs to be moved to clear the level. It moves by step
 The dot is the position the position where the box has to be to clear the level. It cannot be moved and can be more than one. Is represented as a red dot.
 
 #### The walls:
-the walls limit the player and boxes movement so the game is more entertaining and difficult.
+The walls limit the player and boxes movement so the game is more entertaining and difficult.
+
+### Controls
+
+The controls in and out of the gameplay will be:
+
+inputs | controls
+------------ | -------------
+a | left
+d | right
+w | up
+s | down
+j | pause/select
