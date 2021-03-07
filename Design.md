@@ -1,4 +1,4 @@
-### Game history
+## Game history
 
 This game starts with a meaningful history. First, There is a girl. Well, a really beautiful girl. And our hero in a yellow car ask her to get together some coffee. In this moment, a way more cooler car appears, and the guy from the other car ask her the same question. Obviously, the girl get in the fanciest car. At this point, our hero decides to get a new car. And so the story begins. Those are the images of the story. 
 
@@ -14,7 +14,7 @@ This game starts with a meaningful history. First, There is a girl. Well, a real
 <img src="https://github.com/AlCh440/SmallBrains/blob/main/WikiResources/Images/game_intro/image10.png" width="122" height="111"> 
 
 
-### Level analysis
+## Level analysis
 
 The game has no complex mechanics nor items, you have 4 total inputs in game, which are: up, down, left and right. There are no items that change the mechanics. There are 50 levels, but we are only making 5, so we will only show those 5 levels:
 
@@ -48,7 +48,7 @@ This level is the most difficult due to the reduction of mobility.
 
 The player can move in any of the four directions if he has not any wall in that direction. The boxes are not a collision layout if they have not a wall in the direction the player is moving the box to.
 
-### Gameplay:
+## Gameplay:
 
 #### The player:
 The player controls are simple, the player moves in four directions making "steps". We will call a step is a determined unknown distance, but it is always the same, so we can create a bi-dimensional array of positions where the player can be. The player movement is limited by the walls and boxes.
@@ -62,7 +62,7 @@ The dot is the position the position where the box has to be to clear the level.
 #### The walls:
 The walls limit the player and boxes movement so the game is more entertaining and difficult.
 
-### Controls
+## Controls
 
 The controls in and out of the gameplay will be:
 
