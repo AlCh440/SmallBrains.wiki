@@ -1,4 +1,5 @@
 # MENU
+* [TEAM][TEAM] 
 * [Home][welcomepage]
 * [General analysis][generalanalysis]
 * [Design][design]
@@ -12,3 +13,4 @@
 [ui]: https://github.com/AlCh440/SmallBrains/wiki/UI
 [audio]: https://github.com/AlCh440/SmallBrains/wiki/Audio
 [art]: https://github.com/AlCh440/SmallBrains/wiki/Art
+[TEAM]: https://github.com/AlCh440/SmallBrains/wiki/TEAM
